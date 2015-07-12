@@ -1,0 +1,1 @@
+![plot2.png](file:///C:/Users/DELL/Documents/ExData_Plotting1/plot2.png)
